@@ -314,5 +314,3 @@ Q3 Techtfq 120years olympic/
 
 This project demonstrates an end-to-end SQL data analysis pipeline on a multi-decade historical dataset. By applying PostgreSQL window functions, CTEs, and `CROSSTAB` pivot logic, 20 distinct business and historical questions were answered, transforming over 270,000 athlete event records into structured KPIs and actionable recommendations.
 
----
-*Created as part of the TechTFQ 120 Years of Olympic History SQL Challenge.*

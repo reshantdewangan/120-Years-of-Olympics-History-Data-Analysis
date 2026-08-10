@@ -205,8 +205,7 @@ Q3 Techtfq 120years olympic/
 ├── athlete_events.csv              # Raw CSV data containing 271k+ event records
 ├── noc_regions.csv                 # NOC country code region lookup mapping
 ├── athlete_events csv file link.txt# Link reference for large dataset source
-├── New Text Document.txt           # Master list of 20 analytical questions
-├── promptforreadme.txt             # Guidance document for README requirements
+├── List of Queries to solve.txt    # Master list of 20 analytical questions
 │
 ├── Query-1.sql                     # Total Olympic games held
 ├── Query-2.sql                     # List of all Olympic games held (Year, Season, City)
